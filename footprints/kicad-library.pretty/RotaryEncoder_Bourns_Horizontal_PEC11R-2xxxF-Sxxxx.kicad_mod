@@ -332,7 +332,7 @@
 			(xyz 0 180 90)
 		)
 	)
-	(model "../../3dmodels/kicad-library.3dshapes/PEC11R-2X30F-SXXXX2.step"
+	(model "../../3dmodels/kicad-library.3dshapes/PEC11R-2X30F-SXXXX.step"
 		(hide yes)
 		(offset
 			(xyz -2.52 -2.5 10)
